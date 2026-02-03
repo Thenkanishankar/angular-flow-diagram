@@ -1,0 +1,12 @@
+<div id="canvas">
+  <div
+    *ngFor="let node of nodes"
+    class="node"
+    [id]="node.id"
+    [style.left.px]="node.x"
+    [style.top.px]="node.y"
+  >
+    {{ node.label }}
+    <span class="tooltip">{{ node.description }}</span>
+  </div>
+</div>
